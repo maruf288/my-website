@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Network Engineer Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+nav {
+    background: #0a192f;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(to right, #0077b6, #00b4d8);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 40px;
+}
+
+/* Section */
+section {
+    padding: 40px 20px;
+}
+
+/* Card */
+.card {
+    background: #f4f4f4;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+}
+.skills .card {
+    flex: 1 1 200px;
+}
+
+/* Footer */
+footer {
+    background: #0a192f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Button */
+.btn {
+    background: #0077b6;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Responsive */
+@media(max-width: 600px){
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div><b>My Portfolio</b></div>
+    <div>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+    <h1>MD Abdulla</h1>
+    <p>Network Engineer | CCNA Learner</p>
+    <button class="btn">Hire Me</button>
+</div>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+        I am a Diploma student in Computer Technology. I am passionate about Networking,
+        IP Addressing, LAN setup, and building modern websites.
+        </p>
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <div class="card">IP Addressing</div>
+        <div class="card">LAN Setup</div>
+        <div class="card">Routing Basics</div>
+        <div class="card">HTML & CSS</div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section>
+    <h2>Projects</h2>
+    <div class="card">
+        <h3>Network Setup Project</h3>
+        <p>Designed and configured LAN network.</p>
+    </div>
+
+    <div class="card">
+        <h3>Personal Website</h3>
+        <p>Created a responsive portfolio website.</p>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+        <p>Email: marufmdabdullaall191@gmail.com</p>
+        <p>Phone: 01325700768</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 MD Abdulla | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
